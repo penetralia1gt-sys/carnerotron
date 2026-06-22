@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Carnets QR",
+  "description": "Crea y genera automáticamente carnets de identificación profesional con códigos QR dinámicos. Admite plantillas, edición manual, carga e importación masiva por lotes (CSV) y captura de fotos con la cámara.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
